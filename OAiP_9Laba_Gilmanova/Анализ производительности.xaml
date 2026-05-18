@@ -1,0 +1,61 @@
+﻿<Window x:Class="OAiP_9Laba_Gilmanova.Анализ_производительности"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:OAiP_9Laba_Gilmanova"
+        mc:Ignorable="d"
+        Title="Анализ_производительности" Height="450" Width="800">
+    <Grid>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+        </Grid.RowDefinitions>
+
+        <Button Grid.Row="0" Content="Назад" HorizontalAlignment="Left" Width="80" Height="30" Margin="15,15,0,15" Click="BackButton_Click"/>
+
+        <GroupBox Grid.Row="1" Header="Параметры тестирования" Margin="0,0,0,0">
+            <StackPanel Margin="10">
+                <StackPanel Orientation="Horizontal" Margin="0,0,0,10">
+                    <TextBlock Text="Размеры массивов (через запятую):" Width="200" VerticalAlignment="Center"/>
+                    <TextBox x:Name="SizesBox" Text="10, 100, 150" Width="200"/>
+                </StackPanel>
+            </StackPanel>
+        </GroupBox>
+
+        <GroupBox Grid.Row="2" Header="Результаты тестирования" Margin="0,0,0,0">
+            <DataGrid x:Name="ResultsGrid" 
+                      AutoGenerateColumns="False" 
+                      CanUserAddRows="False" 
+                      CanUserDeleteRows="False"
+                      IsReadOnly="True"
+                      Margin="5"
+                      FontFamily="Courier New"
+                      FontSize="12"
+                      Height="150">
+                <DataGrid.Columns>
+                    <DataGridTextColumn Header="Количество элементов" Binding="{Binding Size}" Width="150"/>
+                    <DataGridTextColumn Header="Метод обмена" Binding="{Binding BubbleStats}" Width="280"/>
+                    <DataGridTextColumn Header="Поразрядная сортировка" Binding="{Binding RadixStats}" Width="280"/>
+                </DataGrid.Columns>
+            </DataGrid>
+        </GroupBox>
+        
+        <GroupBox Grid.Row="3" Header="Анализ" Margin="0,0">
+            <ScrollViewer MaxHeight="150">
+                <TextBlock x:Name="AnalysisText" TextWrapping="Wrap" 
+                           Margin="10" FontSize="12"
+                           Text="Нажмите 'Начать анализ' для начала тестирования"/>
+            </ScrollViewer>
+        </GroupBox>
+
+        <!-- Кнопка Начать анализ -->
+        <Button x:Name="btnStartAnalysis" Grid.Row="4" Content="Начать анализ" HorizontalAlignment="Center" 
+                Width="150" Height="35" Background="Orange" 
+                FontSize="14" Click="StartAnalysis_Click"
+                VerticalAlignment="Top" Margin="0,20,0,0"/>
+    </Grid>
+</Window>

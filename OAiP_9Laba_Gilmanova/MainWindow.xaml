@@ -1,0 +1,70 @@
+﻿<Window x:Class="OAiP_9Laba_Gilmanova.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:OAiP_9Laba_Gilmanova"
+        mc:Ignorable="d"
+        Title="MainWindow" Height="450" Width="800">
+    <Grid Margin="10">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="250"/>
+            <ColumnDefinition Width="*"/>
+        </Grid.ColumnDefinitions>
+
+        <StackPanel Grid.Row="0" Grid.Column="0">
+            <Label Content="Сгенерировать массив:" FontWeight="Bold"/>
+            <Slider x:Name="BrushSizeSlider" Minimum="1" Maximum="20" Value="5" Margin="5"/>
+            <StackPanel Orientation="Horizontal" Margin="0,0,0,10">
+                <TextBlock Text="Количество элементов:" VerticalAlignment="Center" Width="130"/>
+                <TextBox x:Name="txtArraySize" Text="20" Width="60" TextAlignment="Center" Margin="5,0,0,0"/>
+            </StackPanel>
+        </StackPanel>
+
+        <StackPanel  Grid.Row="1" Grid.Column="0">
+            <Button x:Name="GenerateArray" Content="Сгенерировать массив" Background="CadetBlue"
+                    Margin="0,0,0,5" Padding="0,5" Click="Btn_GenerateArray"/>
+            <Button x:Name="ArrayFile" Content="Массив из файла"
+                    Margin="0,0,0,5" Padding="0,5" Click="Btn_ArrayFile"/>
+        </StackPanel>
+
+        <StackPanel  Grid.Row="2" Grid.Column="0">
+            <Label Content="Метод сортировки:" FontWeight="Bold"/>
+            <RadioButton x:Name="rbExchangeSort" Content="Метод обмена" Margin="0,3" IsChecked="True" VerticalAlignment="Center"/>
+            <RadioButton x:Name="rbBitwiseSort" Content="Поразрядная сортировка" VerticalAlignment="Center"/>
+        </StackPanel>
+
+        <StackPanel Grid.Row="3" Grid.Column="0">
+            <Label Content="Результат сортировки:" FontWeight="Bold"/>
+            <TextBlock x:Name="txtComparison" Text="Количество сравнений: 0" Margin="0,3"/>
+            <TextBlock x:Name="txtPermutation" Text="Количество перестановок: 0" Margin="0,3"/>
+            <TextBlock x:Name="txtTime" Text="Время сортировки: 0 сек" Margin="0,3"/>
+        </StackPanel>
+        
+        <DockPanel Grid.Row="4" Grid.Column="0">
+            <Button x:Name="StartSorting" Content="Начать сортировку" Height="30" Margin="0,5,0,0"
+                DockPanel.Dock="Left" Background="YellowGreen" Click="Btn_StartSorting"/>
+            <Button x:Name="ClearValues" Content="Очистить значения" Height="30" DockPanel.Dock="Right"
+                  Background="Red" Margin="5,5,5,0" Click="Btn_ClearValues"/>
+        </DockPanel>
+        
+        <StackPanel  Grid.Row="5" Grid.Column="0">
+            <Button x:Name="SaveFile" Content="Сохранить в файл" Background="Blue" Foreground="White"
+            Margin="0,5,0,5" Padding="0,5" Click="Btn_SaveFile"/>
+            <Button x:Name="SortingAnalysis" Content="Анализ методов сортировки" Background="Orange"
+            Margin="0,0,0,5" Padding="0,5" Click="SortingAnalysis_Click"/>
+        </StackPanel>
+        <RichTextBox x:Name="rtbArray" Grid.Row="0" Grid.Column="1" Grid.RowSpan="7" 
+                     Margin="10,0,0,0" FontFamily="Consolas" FontSize="12"
+                     VerticalScrollBarVisibility="Auto"/>
+    </Grid>
+</Window>

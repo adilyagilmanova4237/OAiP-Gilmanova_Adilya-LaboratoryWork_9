@@ -1,0 +1,167 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\\u041F\u043E\u043B\u044C\u0437\u043E\u0432\u0430\u0442\u0435\u043B\u044C\\Desktop\\OAiP_9Laba_Gilmanova\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A991192F-C378-4FBE-A051-33443E6A2DF1}|OAiP_9Laba_Gilmanova\\OAiP_9Laba_Gilmanova.csproj|c:\\users\\\u043F\u043E\u043B\u044C\u0437\u043E\u0432\u0430\u0442\u0435\u043B\u044C\\desktop\\oaip_9laba_gilmanova\\oaip_9laba_gilmanova\\context.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A991192F-C378-4FBE-A051-33443E6A2DF1}|OAiP_9Laba_Gilmanova\\OAiP_9Laba_Gilmanova.csproj|solutionrelative:oaip_9laba_gilmanova\\context.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A991192F-C378-4FBE-A051-33443E6A2DF1}|OAiP_9Laba_Gilmanova\\OAiP_9Laba_Gilmanova.csproj|c:\\users\\\u043F\u043E\u043B\u044C\u0437\u043E\u0432\u0430\u0442\u0435\u043B\u044C\\desktop\\oaip_9laba_gilmanova\\oaip_9laba_gilmanova\\istrategy.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A991192F-C378-4FBE-A051-33443E6A2DF1}|OAiP_9Laba_Gilmanova\\OAiP_9Laba_Gilmanova.csproj|solutionrelative:oaip_9laba_gilmanova\\istrategy.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A991192F-C378-4FBE-A051-33443E6A2DF1}|OAiP_9Laba_Gilmanova\\OAiP_9Laba_Gilmanova.csproj|c:\\users\\\u043F\u043E\u043B\u044C\u0437\u043E\u0432\u0430\u0442\u0435\u043B\u044C\\desktop\\oaip_9laba_gilmanova\\oaip_9laba_gilmanova\\sortingdata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A991192F-C378-4FBE-A051-33443E6A2DF1}|OAiP_9Laba_Gilmanova\\OAiP_9Laba_Gilmanova.csproj|solutionrelative:oaip_9laba_gilmanova\\sortingdata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A991192F-C378-4FBE-A051-33443E6A2DF1}|OAiP_9Laba_Gilmanova\\OAiP_9Laba_Gilmanova.csproj|c:\\users\\\u043F\u043E\u043B\u044C\u0437\u043E\u0432\u0430\u0442\u0435\u043B\u044C\\desktop\\oaip_9laba_gilmanova\\oaip_9laba_gilmanova\\bubblesort.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A991192F-C378-4FBE-A051-33443E6A2DF1}|OAiP_9Laba_Gilmanova\\OAiP_9Laba_Gilmanova.csproj|solutionrelative:oaip_9laba_gilmanova\\bubblesort.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A991192F-C378-4FBE-A051-33443E6A2DF1}|OAiP_9Laba_Gilmanova\\OAiP_9Laba_Gilmanova.csproj|c:\\users\\\u043F\u043E\u043B\u044C\u0437\u043E\u0432\u0430\u0442\u0435\u043B\u044C\\desktop\\oaip_9laba_gilmanova\\oaip_9laba_gilmanova\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A991192F-C378-4FBE-A051-33443E6A2DF1}|OAiP_9Laba_Gilmanova\\OAiP_9Laba_Gilmanova.csproj|solutionrelative:oaip_9laba_gilmanova\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A991192F-C378-4FBE-A051-33443E6A2DF1}|OAiP_9Laba_Gilmanova\\OAiP_9Laba_Gilmanova.csproj|c:\\users\\\u043F\u043E\u043B\u044C\u0437\u043E\u0432\u0430\u0442\u0435\u043B\u044C\\desktop\\oaip_9laba_gilmanova\\oaip_9laba_gilmanova\\\u0430\u043D\u0430\u043B\u0438\u0437 \u043F\u0440\u043E\u0438\u0437\u0432\u043E\u0434\u0438\u0442\u0435\u043B\u044C\u043D\u043E\u0441\u0442\u0438.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A991192F-C378-4FBE-A051-33443E6A2DF1}|OAiP_9Laba_Gilmanova\\OAiP_9Laba_Gilmanova.csproj|solutionrelative:oaip_9laba_gilmanova\\\u0430\u043D\u0430\u043B\u0438\u0437 \u043F\u0440\u043E\u0438\u0437\u0432\u043E\u0434\u0438\u0442\u0435\u043B\u044C\u043D\u043E\u0441\u0442\u0438.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A991192F-C378-4FBE-A051-33443E6A2DF1}|OAiP_9Laba_Gilmanova\\OAiP_9Laba_Gilmanova.csproj|c:\\users\\\u043F\u043E\u043B\u044C\u0437\u043E\u0432\u0430\u0442\u0435\u043B\u044C\\desktop\\oaip_9laba_gilmanova\\oaip_9laba_gilmanova\\\u0430\u043D\u0430\u043B\u0438\u0437 \u043F\u0440\u043E\u0438\u0437\u0432\u043E\u0434\u0438\u0442\u0435\u043B\u044C\u043D\u043E\u0441\u0442\u0438.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{A991192F-C378-4FBE-A051-33443E6A2DF1}|OAiP_9Laba_Gilmanova\\OAiP_9Laba_Gilmanova.csproj|solutionrelative:oaip_9laba_gilmanova\\\u0430\u043D\u0430\u043B\u0438\u0437 \u043F\u0440\u043E\u0438\u0437\u0432\u043E\u0434\u0438\u0442\u0435\u043B\u044C\u043D\u043E\u0441\u0442\u0438.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A991192F-C378-4FBE-A051-33443E6A2DF1}|OAiP_9Laba_Gilmanova\\OAiP_9Laba_Gilmanova.csproj|c:\\users\\\u043F\u043E\u043B\u044C\u0437\u043E\u0432\u0430\u0442\u0435\u043B\u044C\\desktop\\oaip_9laba_gilmanova\\oaip_9laba_gilmanova\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{A991192F-C378-4FBE-A051-33443E6A2DF1}|OAiP_9Laba_Gilmanova\\OAiP_9Laba_Gilmanova.csproj|solutionrelative:oaip_9laba_gilmanova\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A991192F-C378-4FBE-A051-33443E6A2DF1}|OAiP_9Laba_Gilmanova\\OAiP_9Laba_Gilmanova.csproj|c:\\users\\\u043F\u043E\u043B\u044C\u0437\u043E\u0432\u0430\u0442\u0435\u043B\u044C\\desktop\\oaip_9laba_gilmanova\\oaip_9laba_gilmanova\\radixsort.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A991192F-C378-4FBE-A051-33443E6A2DF1}|OAiP_9Laba_Gilmanova\\OAiP_9Laba_Gilmanova.csproj|solutionrelative:oaip_9laba_gilmanova\\radixsort.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "\u0410\u043D\u0430\u043B\u0438\u0437 \u043F\u0440\u043E\u0438\u0437\u0432\u043E\u0434\u0438\u0442\u0435\u043B\u044C\u043D\u043E\u0441\u0442\u0438.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\\u041F\u043E\u043B\u044C\u0437\u043E\u0432\u0430\u0442\u0435\u043B\u044C\\Desktop\\OAiP_9Laba_Gilmanova\\OAiP_9Laba_Gilmanova\\\u0410\u043D\u0430\u043B\u0438\u0437 \u043F\u0440\u043E\u0438\u0437\u0432\u043E\u0434\u0438\u0442\u0435\u043B\u044C\u043D\u043E\u0441\u0442\u0438.xaml.cs",
+              "RelativeDocumentMoniker": "OAiP_9Laba_Gilmanova\\\u0410\u043D\u0430\u043B\u0438\u0437 \u043F\u0440\u043E\u0438\u0437\u0432\u043E\u0434\u0438\u0442\u0435\u043B\u044C\u043D\u043E\u0441\u0442\u0438.xaml.cs",
+              "ToolTip": "C:\\Users\\\u041F\u043E\u043B\u044C\u0437\u043E\u0432\u0430\u0442\u0435\u043B\u044C\\Desktop\\OAiP_9Laba_Gilmanova\\OAiP_9Laba_Gilmanova\\\u0410\u043D\u0430\u043B\u0438\u0437 \u043F\u0440\u043E\u0438\u0437\u0432\u043E\u0434\u0438\u0442\u0435\u043B\u044C\u043D\u043E\u0441\u0442\u0438.xaml.cs",
+              "RelativeToolTip": "OAiP_9Laba_Gilmanova\\\u0410\u043D\u0430\u043B\u0438\u0437 \u043F\u0440\u043E\u0438\u0437\u0432\u043E\u0434\u0438\u0442\u0435\u043B\u044C\u043D\u043E\u0441\u0442\u0438.xaml.cs",
+              "ViewState": "AgIAAJAAAAAAAAAAAAAwwBIAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-20T15:10:21.068Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\\u041F\u043E\u043B\u044C\u0437\u043E\u0432\u0430\u0442\u0435\u043B\u044C\\Desktop\\OAiP_9Laba_Gilmanova\\OAiP_9Laba_Gilmanova\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "OAiP_9Laba_Gilmanova\\MainWindow.xaml",
+              "ToolTip": "C:\\Users\\\u041F\u043E\u043B\u044C\u0437\u043E\u0432\u0430\u0442\u0435\u043B\u044C\\Desktop\\OAiP_9Laba_Gilmanova\\OAiP_9Laba_Gilmanova\\MainWindow.xaml",
+              "RelativeToolTip": "OAiP_9Laba_Gilmanova\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-04-06T16:46:06.304Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "RadixSort.cs",
+              "DocumentMoniker": "C:\\Users\\\u041F\u043E\u043B\u044C\u0437\u043E\u0432\u0430\u0442\u0435\u043B\u044C\\Desktop\\OAiP_9Laba_Gilmanova\\OAiP_9Laba_Gilmanova\\RadixSort.cs",
+              "RelativeDocumentMoniker": "OAiP_9Laba_Gilmanova\\RadixSort.cs",
+              "ToolTip": "C:\\Users\\\u041F\u043E\u043B\u044C\u0437\u043E\u0432\u0430\u0442\u0435\u043B\u044C\\Desktop\\OAiP_9Laba_Gilmanova\\OAiP_9Laba_Gilmanova\\RadixSort.cs",
+              "RelativeToolTip": "OAiP_9Laba_Gilmanova\\RadixSort.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-07T10:40:02.723Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "BubbleSort.cs",
+              "DocumentMoniker": "C:\\Users\\\u041F\u043E\u043B\u044C\u0437\u043E\u0432\u0430\u0442\u0435\u043B\u044C\\Desktop\\OAiP_9Laba_Gilmanova\\OAiP_9Laba_Gilmanova\\BubbleSort.cs",
+              "RelativeDocumentMoniker": "OAiP_9Laba_Gilmanova\\BubbleSort.cs",
+              "ToolTip": "C:\\Users\\\u041F\u043E\u043B\u044C\u0437\u043E\u0432\u0430\u0442\u0435\u043B\u044C\\Desktop\\OAiP_9Laba_Gilmanova\\OAiP_9Laba_Gilmanova\\BubbleSort.cs",
+              "RelativeToolTip": "OAiP_9Laba_Gilmanova\\BubbleSort.cs",
+              "ViewState": "AgIAADMAAAAAAAAAAAAAADEAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-07T10:38:59.887Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Context.cs",
+              "DocumentMoniker": "C:\\Users\\\u041F\u043E\u043B\u044C\u0437\u043E\u0432\u0430\u0442\u0435\u043B\u044C\\Desktop\\OAiP_9Laba_Gilmanova\\OAiP_9Laba_Gilmanova\\Context.cs",
+              "RelativeDocumentMoniker": "OAiP_9Laba_Gilmanova\\Context.cs",
+              "ToolTip": "C:\\Users\\\u041F\u043E\u043B\u044C\u0437\u043E\u0432\u0430\u0442\u0435\u043B\u044C\\Desktop\\OAiP_9Laba_Gilmanova\\OAiP_9Laba_Gilmanova\\Context.cs",
+              "RelativeToolTip": "OAiP_9Laba_Gilmanova\\Context.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-07T10:38:19.069Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\\u041F\u043E\u043B\u044C\u0437\u043E\u0432\u0430\u0442\u0435\u043B\u044C\\Desktop\\OAiP_9Laba_Gilmanova\\OAiP_9Laba_Gilmanova\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "OAiP_9Laba_Gilmanova\\MainWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\\u041F\u043E\u043B\u044C\u0437\u043E\u0432\u0430\u0442\u0435\u043B\u044C\\Desktop\\OAiP_9Laba_Gilmanova\\OAiP_9Laba_Gilmanova\\MainWindow.xaml.cs",
+              "RelativeToolTip": "OAiP_9Laba_Gilmanova\\MainWindow.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAALYAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-06T16:46:04.062Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "SortingData.cs",
+              "DocumentMoniker": "C:\\Users\\\u041F\u043E\u043B\u044C\u0437\u043E\u0432\u0430\u0442\u0435\u043B\u044C\\Desktop\\OAiP_9Laba_Gilmanova\\OAiP_9Laba_Gilmanova\\SortingData.cs",
+              "RelativeDocumentMoniker": "OAiP_9Laba_Gilmanova\\SortingData.cs",
+              "ToolTip": "C:\\Users\\\u041F\u043E\u043B\u044C\u0437\u043E\u0432\u0430\u0442\u0435\u043B\u044C\\Desktop\\OAiP_9Laba_Gilmanova\\OAiP_9Laba_Gilmanova\\SortingData.cs",
+              "RelativeToolTip": "OAiP_9Laba_Gilmanova\\SortingData.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAAAAIAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-07T10:37:24.025Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "IStrategy.cs",
+              "DocumentMoniker": "C:\\Users\\\u041F\u043E\u043B\u044C\u0437\u043E\u0432\u0430\u0442\u0435\u043B\u044C\\Desktop\\OAiP_9Laba_Gilmanova\\OAiP_9Laba_Gilmanova\\IStrategy.cs",
+              "RelativeDocumentMoniker": "OAiP_9Laba_Gilmanova\\IStrategy.cs",
+              "ToolTip": "C:\\Users\\\u041F\u043E\u043B\u044C\u0437\u043E\u0432\u0430\u0442\u0435\u043B\u044C\\Desktop\\OAiP_9Laba_Gilmanova\\OAiP_9Laba_Gilmanova\\IStrategy.cs",
+              "RelativeToolTip": "OAiP_9Laba_Gilmanova\\IStrategy.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-06T18:52:01.278Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "\u0410\u043D\u0430\u043B\u0438\u0437 \u043F\u0440\u043E\u0438\u0437\u0432\u043E\u0434\u0438\u0442\u0435\u043B\u044C\u043D\u043E\u0441\u0442\u0438.xaml",
+              "DocumentMoniker": "C:\\Users\\\u041F\u043E\u043B\u044C\u0437\u043E\u0432\u0430\u0442\u0435\u043B\u044C\\Desktop\\OAiP_9Laba_Gilmanova\\OAiP_9Laba_Gilmanova\\\u0410\u043D\u0430\u043B\u0438\u0437 \u043F\u0440\u043E\u0438\u0437\u0432\u043E\u0434\u0438\u0442\u0435\u043B\u044C\u043D\u043E\u0441\u0442\u0438.xaml",
+              "RelativeDocumentMoniker": "OAiP_9Laba_Gilmanova\\\u0410\u043D\u0430\u043B\u0438\u0437 \u043F\u0440\u043E\u0438\u0437\u0432\u043E\u0434\u0438\u0442\u0435\u043B\u044C\u043D\u043E\u0441\u0442\u0438.xaml",
+              "ToolTip": "C:\\Users\\\u041F\u043E\u043B\u044C\u0437\u043E\u0432\u0430\u0442\u0435\u043B\u044C\\Desktop\\OAiP_9Laba_Gilmanova\\OAiP_9Laba_Gilmanova\\\u0410\u043D\u0430\u043B\u0438\u0437 \u043F\u0440\u043E\u0438\u0437\u0432\u043E\u0434\u0438\u0442\u0435\u043B\u044C\u043D\u043E\u0441\u0442\u0438.xaml",
+              "RelativeToolTip": "OAiP_9Laba_Gilmanova\\\u0410\u043D\u0430\u043B\u0438\u0437 \u043F\u0440\u043E\u0438\u0437\u0432\u043E\u0434\u0438\u0442\u0435\u043B\u044C\u043D\u043E\u0441\u0442\u0438.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-04-20T14:12:41.455Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
